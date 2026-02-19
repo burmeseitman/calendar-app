@@ -1,70 +1,57 @@
-# Getting Started with Create React App
+# Myanmar Bilingual Calendar
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React-based bilingual calendar web app with English and Burmese date display, Myanmar lunisolar conversion, holiday listing, and light/dark mode.
 
-## Available Scripts
+## Screenshot
 
-In the project directory, you can run:
+![Myanmar Bilingual Calendar Screenshot](docs/screenshot.jpg)
 
-### `npm start`
+## Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- English + Burmese date labels in monthly calendar view
+- Myanmar lunisolar date conversion via `myanmar-calendar`
+- Selected-date detail panel (Gregorian, Myanmar lunisolar, Myanmar year, Jovian cycle)
+- Monthly Myanmar holidays panel
+- Holiday highlighting in calendar date cells
+- Light / dark mode toggle
+- Responsive layout for desktop and mobile
+- Styled UI with icons using `react-icons`
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Holiday Data Model
 
-### `npm test`
+The app uses two layers of holiday data:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Curated year datasets in `src/data/myanmarGazettedHolidays.js`
+2. Fallback derived rules for years not curated
 
-### `npm run build`
+Curated years currently included:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- 2024
+- 2026
+- 2027 (estimated)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Data Sources
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Myanmar MOFA public holidays: https://www.mofa.gov.mm/about-myanmar/public-holidays/
+- ASEAN-Japan Centre: https://www.asean.or.jp/en/learn-about-asean-japan/public-holidays-myanmar/
+- PublicHolidays.asia (2027 estimated): https://publicholidays.asia/myanmar/2027-dates/
+- Burmese calendar reference: https://en.wikipedia.org/wiki/Burmese_calendar
 
-### `npm run eject`
+## Getting Started
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm install
+npm start
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Open `http://localhost:3000`.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Scripts
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- `npm start` - start dev server
+- `npm test` - run tests
+- `npm run build` - create production build
 
-## Learn More
+## License
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+MIT License. See `LICENSE`.
