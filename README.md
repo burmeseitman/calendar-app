@@ -4,7 +4,7 @@ A React-based bilingual calendar web app with English and Burmese date display, 
 
 ## Screenshot
 
-![Myanmar Bilingual Calendar Screenshot](docs/screenshot.jpg)
+![Myanmar Bilingual Calendar Screenshot](docs/screenshot.png)
 
 ## Features
 
